@@ -1,0 +1,12 @@
+# berkas hasil build
+bin/
+obj/
+
+# berkas pengguna Visual Studio / VS Code
+.vs/
+*.user
+*.suo
+
+# database lokal (dibuat otomatis saat aplikasi dijalankan)
+# hapus tanda # di bawah kalau tidak ingin data contoh ikut tersimpan
+# ruangan.db
